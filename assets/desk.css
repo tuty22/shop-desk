@@ -1,0 +1,19 @@
+.shop-desk [hidden]{display:none!important}
+.shop-desk{max-width:1200px}
+.shop-desk .sd-card{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:16px 20px;margin:16px 0}
+.shop-desk .sd-card h2{margin-top:0}
+.shop-desk .sd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 16px;margin-bottom:16px}
+.shop-desk label{display:block;font-weight:600}
+.shop-desk .sd-grid input,.shop-desk .sd-grid select,.shop-desk textarea{width:100%;max-width:none;min-height:36px;margin-top:4px;font-weight:400}
+.shop-desk .sd-check{font-weight:400}
+.shop-desk .sd-check input{width:auto;min-height:0}
+.shop-desk .sd-product{display:grid;grid-template-columns:1fr 90px;gap:10px;margin-bottom:8px}
+.shop-desk .sd-product .select2-container{width:100%!important}
+.shop-desk .sd-state{display:inline-block;border-radius:12px;padding:3px 10px;background:#f0f0f1;color:#1d2327}
+.shop-desk .sd-waiting{background:#fcf0cf;color:#614200}
+.shop-desk .sd-delivered{background:#d5f0dc;color:#0a4b1e}
+.shop-desk .sd-refused,.shop-desk .sd-expired,.shop-desk .sd-returning,.shop-desk .sd-lost,.shop-desk .sd-unclear{background:#fbe3e4;color:#8a1f22}
+.shop-desk .sd-line{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.shop-desk .sd-line form{margin:0}
+.shop-desk .sd-error{color:#8a1f22}
+@media (max-width:782px){.shop-desk table.sd-list thead{display:none}.shop-desk table.sd-list tr{display:block;padding:10px 4px;border-bottom:1px solid #dcdcde}.shop-desk table.sd-list td{display:block;padding:3px 10px}}
